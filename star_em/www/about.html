@@ -1,0 +1,12 @@
+{% extends "templates/web.html" %}
+{% block page_content %}
+<h1>ABOUT US</h1>
+
+
+{% if is_manager %}
+	{{ secret_message }}
+{% else %}
+	<p>No message for you</p>
+{% endif %}
+
+{% endblock %}

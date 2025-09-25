@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-17 11:13:00.209854",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "talk",
+  "column_break_svwy",
+  "speaker"
+ ],
+ "fields": [
+  {
+   "fetch_from": "talk.speaker",
+   "fieldname": "speaker",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Speaker",
+   "options": "Speaker",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "talk",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Talk",
+   "options": "Talk",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_svwy",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-17 11:27:59.150278",
+ "modified_by": "Administrator",
+ "module": "Event Management",
+ "name": "Conference Talk",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

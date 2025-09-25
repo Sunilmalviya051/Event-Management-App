@@ -1,0 +1,23 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+	<div>
+		<h1>{{ doc.title }}</h1>
+
+		<div>
+			<p>{{ frappe.format_date(doc.start_date) }} - {{ frappe.format_date(doc.end_date) }}</p>
+
+
+			{% for conf_talk in doc.talks %}
+				<div class="card mb-3">
+					<div class="card-body">
+						<h5 class="card-title">{{ frappe.db.get_value("Talk", conf_talk.talk, "title") }}</h5>
+						<p class="card-text">{{ conf_talk.speaker }}</p>
+					</div>
+				</div>
+			{% endfor %}
+		</div>
+
+		<a class="btn btn-primary" href="/register-for-an-event/new?event={{doc.name}}">Register Now</a>
+	</div>
+{% endblock %}
